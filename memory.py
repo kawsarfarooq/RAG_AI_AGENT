@@ -22,7 +22,7 @@ class MemoryStore:
                     self._data = data.get("facts", {})
                     self._conversation_history = data.get("conversations", [])
             except Exception as e:
-                print(f"⚠️ Failed to load memory: {e}")
+                print(f" Failed to load memory: {e}")
                 self._data = {}
                 self._conversation_history = []
         else:
@@ -42,7 +42,7 @@ class MemoryStore:
             with open(self.path, "w", encoding="utf-8") as f:
                 json.dump(data_to_save, f, ensure_ascii=False, indent=2)
         except Exception as e:
-            print(f"⚠️ Failed to save memory: {e}")
+            print(f" Failed to save memory: {e}")
 
     def remember_fact(self, key: str, value: str):
         """Remember a specific fact"""
