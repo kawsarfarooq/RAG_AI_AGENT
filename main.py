@@ -5,7 +5,7 @@ from rich.panel import Panel
 from rich.markdown import Markdown
 from memory import MemoryStore
 
-# Disable telemetry/logs BEFORE importing vector (which imports Chroma)
+# Disable telemetry/logs
 os.environ["ANONYMIZED_TELEMETRY"] = "false"
 os.environ["CHROMA_TELEMETRY_ENABLED"] = "false"
 os.environ["CHROMA_SENTRY_ENABLED"] = "false"
@@ -47,11 +47,11 @@ ANSWER RULES:
 - Never use information from your training data
 
 EXAMPLES:
-✅ "Your name is Kasa" (if user told you)
-✅ "The president is John Smith" (if user told you) 
-✅ "France has great food" (if in documents)
-❌ "The president is Emmanuel Macron" (external knowledge)
-❌ "Paris is the capital of France" (external knowledge)"""
+"Your name is Kasa" (if user told you)
+"The president is John Smith" (if user told you) 
+"France has great food" (if in documents)
+"The president is Emmanuel Macron" (external knowledge)
+"Paris is the capital of France" (external knowledge)"""
 
 # ---------- Moonshot Chat Completions ----------
 def moonshot_chat(messages, temperature=0.1) -> str:
@@ -73,14 +73,14 @@ def moonshot_chat(messages, temperature=0.1) -> str:
     try:
         resp = requests.post(url, json=payload, headers=headers, timeout=120)
         if resp.status_code == 429:
-            return "❌ Rate limit exceeded. Please wait a moment."
+            return " Rate limit exceeded. Please wait a moment."
         resp.raise_for_status()
         data = resp.json()
         return data["choices"][0]["message"]["content"]
     except requests.exceptions.RequestException as e:
-        return f"❌ API Error: {str(e)}"
+        return f" API Error: {str(e)}"
     except Exception as e:
-        return f"❌ Unexpected error: {str(e)}"
+        return f" Unexpected error: {str(e)}"
 
 def docs_to_context(docs) -> str:
     if not docs:
@@ -148,7 +148,7 @@ def maybe_handle_remember_command(user_input: str) -> bool:
             parts = content.split(":", 1)
         else:
             mem.remember_fact(f"fact_{len(mem.get_all_memories())}", content)
-            console.print(Panel(f"✅ [green]Remembered fact:[/green] {content}", 
+            console.print(Panel(f" [green]Remembered fact:[/green] {content}", 
                               title="Memory Updated", style="green"))
             return True
         
@@ -157,7 +157,7 @@ def maybe_handle_remember_command(user_input: str) -> bool:
             value = parts[1].strip()
             if key and value:
                 mem.remember_fact(key, value)
-                console.print(Panel(f"✅ [green]Remembered:[/green] {key} = {value}", 
+                console.print(Panel(f" [green]Remembered:[/green] {key} = {value}", 
                                   title="Memory Updated", style="green"))
                 return True
 
@@ -165,17 +165,17 @@ def maybe_handle_remember_command(user_input: str) -> bool:
     if low.startswith("forget "):
         key = low.replace("forget ", "").strip()
         if mem.forget(key):
-            console.print(Panel(f"🗑️ [yellow]Forgot:[/yellow] {key}", 
+            console.print(Panel(f" [yellow]Forgot:[/yellow] {key}", 
                               title="Memory Updated", style="yellow"))
         else:
-            console.print(Panel(f"❌ [red]Not found:[/red] {key}", 
+            console.print(Panel(f" [red]Not found:[/red] {key}", 
                               title="Error", style="red"))
         return True
 
     # Clear all memory
     if low == "clear memory":
         mem.clear_all()
-        console.print(Panel("🗑️ [yellow]All memory cleared[/yellow]", 
+        console.print(Panel(" [yellow]All memory cleared[/yellow]", 
                           title="Memory Reset", style="yellow"))
         return True
 
@@ -239,9 +239,9 @@ def display_help():
  **Conversation & RAG Based Agent**
 
 **CORE PRINCIPLE:**
-- ✅ **I remember everything you tell me**
-- ✅ **I learn from your documents** 
-- 🚫 **I don't use pre-trained world knowledge**
+-  **I remember everything you tell me**
+-  **I learn from your documents** 
+-  **I don't use pre-trained world knowledge**
 
 **WHAT I CAN DO:**
 - Remember: "My name is Kasa" → "Your name is Kasa"
