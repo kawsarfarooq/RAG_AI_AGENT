@@ -75,7 +75,7 @@ python main.py
 
 The system will automatically index local documents on first launch and be ready for conversation.
 
-# Configuration
+## Configuration
 **Environment Variables**
 
 Create a ```.env``` file with:
@@ -107,7 +107,7 @@ rm -rf chroma_rag_db
 python main.py
 ```
 
-# Usage Examples
+## Usage Examples
 **Basic Interaction**
 ```text
 You> My name is Kasa and I'm a new PhD student in China.
@@ -136,21 +136,21 @@ Agent> Recent conversation: :
        - favorite programming language: Python
 ```
 
-# Architecture
-**Core Components**
+## Architecture
+**Core Components:**
 - **Vector Store**: ChromaDB with local embeddings
 - **Embeddings**: Sentence-transformers (all-MiniLM-L6-v2)
 - **Document Processors**: PDF, TXT, and MD support via LangChain
 - **Memory System**: JSON-based persistent storage with intelligent fact extraction
 - **Chat Interface**: Moonshot AI API with strict local-knowledge enforcement
 
-# Data Flow
+## Data Flow
 1. **Document Ingestion**: Files → Text Extraction → Embedding → Vector Storage
 2. **Query Processing**: Question → Embedding → Semantic Search → Context Assembly
 3. **Response Generation**: Context + Memory + Question → LLM → Answer
 4. **Memory Formation**: Conversation → Fact Extraction → Persistent Storage
 
-# Development
+## Development
 **Project Structure**
 ```text
 moonshot-rag-agent/
@@ -164,7 +164,7 @@ moonshot-rag-agent/
 └── memory.json         # Memory storage (auto-generated)
 ```
 
-**Key Dependencies**
+**Key Dependencies:**
 - **langchain-chroma**: Vector store management
 - **sentence-transformers**: Local embeddings
 - **pypdf**: PDF document processing
