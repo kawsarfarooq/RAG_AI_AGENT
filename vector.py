@@ -1,9 +1,8 @@
-# vector.py
 import os, logging
 from typing import List
 from dotenv import load_dotenv
 
-# --- Disable telemetry/log noise BEFORE importing Chroma ---
+# --- Disable telemetry/log noise ---
 os.environ["ANONYMIZED_TELEMETRY"] = "false"
 os.environ["CHROMA_TELEMETRY_ENABLED"] = "false"
 os.environ["CHROMA_SENTRY_ENABLED"] = "false"
@@ -27,13 +26,13 @@ DB_DIR = os.getenv("CHROMA_DIR", "./chroma_rag_db")
 TOP_K = int(os.getenv("TOP_K", "5"))
 
 # Use FREE local embeddings (no API key needed)
-print("🔄 Loading local embeddings model...")
+print(" Loading local embeddings model...")
 embeddings = HuggingFaceEmbeddings(
     model_name="all-MiniLM-L6-v2",  # Lightweight and fast
     model_kwargs={'device': 'cpu'},
     encode_kwargs={'normalize_embeddings': False}
 )
-print("✅ Local embeddings loaded!")
+print(" Local embeddings loaded!")
 
 # Index on first run
 add_documents = not os.path.exists(DB_DIR)
@@ -57,7 +56,7 @@ def _load_docs_from_folder(folder: str) -> List[Document]:
                 d.metadata["source"] = fname
             docs.extend(ds)
         except Exception as e:
-            print(f"⚠️ Failed to load {fname}: {e}")
+            print(f"Failed to load {fname}: {e}")
             continue
     return docs
 
@@ -69,14 +68,14 @@ vector_store = Chroma(
 )
 
 if add_documents:
-    print(f"🔍 Indexing documents from: {DATA_DIR}")
+    print(f"Indexing documents from: {DATA_DIR}")
     docs = _load_docs_from_folder(DATA_DIR)
     if not docs:
-        print("⚠️ No .txt/.md/.pdf files found in data directory.")
+        print(" No .txt/.md/.pdf files found in data directory.")
     else:
         ids = [f"{d.metadata.get('source','doc')}-{i}" for i, d in enumerate(docs)]
         vector_store.add_documents(documents=docs, ids=ids)
-        print(f"✅ Indexed {len(docs)} documents into {DB_DIR}")
+        print(f"Indexed {len(docs)} documents into {DB_DIR}")
 
 # Public retriever used by main.py
 retriever = vector_store.as_retriever(search_kwargs={"k": TOP_K})
