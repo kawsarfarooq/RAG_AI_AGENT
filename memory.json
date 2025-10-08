@@ -1,0 +1,242 @@
+{
+  "facts": {
+    "user_name": {
+      "value": "kasa",
+      "timestamp": "2025-10-09T04:07:18.032818"
+    },
+    "My name": {
+      "value": "Kasa",
+      "timestamp": "2025-10-09T04:07:18.033935"
+    },
+    "friend_name": {
+      "value": "zarar",
+      "timestamp": "2025-10-09T04:07:32.812128"
+    },
+    "Ramzan": {
+      "value": "also Zarar friend",
+      "timestamp": "2025-10-09T04:07:56.138348"
+    },
+    "Zarar": {
+      "value": "doing Phd",
+      "timestamp": "2025-10-09T03:45:28.293944"
+    },
+    "Who": {
+      "value": "Siwen",
+      "timestamp": "2025-10-09T03:51:23.782218"
+    },
+    "Siwen is my friend and she": {
+      "value": "doing Phd",
+      "timestamp": "2025-10-09T03:50:06.726370"
+    },
+    "that Siwen": {
+      "value": "not in China",
+      "timestamp": "2025-10-09T03:50:28.279550"
+    },
+    "do you know who": {
+      "value": "the presisdent of France",
+      "timestamp": "2025-10-09T03:55:04.127353"
+    },
+    "my friend name": {
+      "value": "Zarar",
+      "timestamp": "2025-10-09T04:07:32.812834"
+    }
+  },
+  "conversations": [
+    {
+      "user": "My name is Kasa",
+      "assistant": "Hello Kasa! It's nice to meet you. What can I help you with today?",
+      "timestamp": "2025-10-09T03:44:18.118374"
+    },
+    {
+      "user": "Ramzan is my friend",
+      "assistant": "Hello Kasa! It's great to hear about your friend Ramzan. How are you both doing? Is there anything specific you'd like to talk about or any help you need regarding your friendship?",
+      "timestamp": "2025-10-09T03:45:20.684857"
+    },
+    {
+      "user": "Zarar is doing Phd",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:45:28.292922"
+    },
+    {
+      "user": "Do you know Ramzan?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:45:39.518181"
+    },
+    {
+      "user": "kasa?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:45:57.928182"
+    },
+    {
+      "user": "Who is my firend?",
+      "assistant": "Ramzan is your friend.",
+      "timestamp": "2025-10-09T03:46:50.736711"
+    },
+    {
+      "user": "Do you know Ramzan?",
+      "assistant": "Yes, I know Ramzan. He is your friend.",
+      "timestamp": "2025-10-09T03:47:19.060273"
+    },
+    {
+      "user": "and me?",
+      "assistant": "You are Kasa.",
+      "timestamp": "2025-10-09T03:47:26.040184"
+    },
+    {
+      "user": "how about Zarar?",
+      "assistant": "Zarar is doing a PhD.",
+      "timestamp": "2025-10-09T03:47:38.098502"
+    },
+    {
+      "user": "Is Ramzan also friend of Zarar?",
+      "assistant": "Based on our previous conversations, I don't have any information about whether Ramzan and Zarar are friends. We've discussed Ramzan as your friend and Zarar doing a PhD, but there's no mention of their relationship with each other.",
+      "timestamp": "2025-10-09T03:48:38.332592"
+    },
+    {
+      "user": "I can tell you that Ramzan and Zarar are friends. and they are also my friend and both of them are in China",
+      "assistant": "Great, thank you for sharing that information, Kasa. Now I know that Ramzan and Zarar are friends, and both of them are your friends as well. Also, they are currently in China. It's nice to have friends in different parts of the world. Is there anything else you'd like to know or discuss?",
+      "timestamp": "2025-10-09T03:49:29.664163"
+    },
+    {
+      "user": "Who are my friends?",
+      "assistant": "Your friends are Ramzan and Zarar.",
+      "timestamp": "2025-10-09T03:49:38.106337"
+    },
+    {
+      "user": "Siwen is my friend and she is doing Phd",
+      "assistant": "Thank you for sharing, Kasa. Now I know that Siwen is also your friend and she is doing a PhD. It seems like you have a diverse group of friends, with some doing PhDs and others living abroad. Is there anything else you'd like to discuss or ask about your friends?",
+      "timestamp": "2025-10-09T03:50:06.724435"
+    },
+    {
+      "user": "Siwen isnt in China",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:50:12.156338"
+    },
+    {
+      "user": "Who is Siwen?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:50:39.075577"
+    },
+    {
+      "user": "Who is Siwen?",
+      "assistant": "Siwen is your friend and she is doing a PhD. She is not in China.",
+      "timestamp": "2025-10-09T03:51:23.781450"
+    },
+    {
+      "user": "Thanks",
+      "assistant": "You're welcome, Kasa! If you have any more questions or need further assistance, feel free to ask.",
+      "timestamp": "2025-10-09T03:54:38.550529"
+    },
+    {
+      "user": "no thanks,",
+      "assistant": "You're welcome, Kasa. If you have any more questions or need further assistance in the future, feel free to ask.",
+      "timestamp": "2025-10-09T03:54:45.615822"
+    },
+    {
+      "user": "do you know who is the presisdent of France?",
+      "assistant": "As of my last update, the President of France is Emmanuel Macron. If there have been any changes since then, I apologize for not having the most current information.",
+      "timestamp": "2025-10-09T03:55:04.126080"
+    },
+    {
+      "user": "how do you know?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:55:16.360996"
+    },
+    {
+      "user": "how do you know the answer? i didnt tell you the name of the presisdent?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:55:45.493261"
+    },
+    {
+      "user": "how do you know the answer? i didnt tell you the name of the presisdent?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:55:52.569633"
+    },
+    {
+      "user": "how do you know the answer? i didnt tell you the name of the presisdent?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:55:56.899932"
+    },
+    {
+      "user": "how do you know the answer? i didnt tell you the name of the presisdent?",
+      "assistant": "❌ API Error: 429 Client Error: Too Many Requests for url: https://api.moonshot.cn/v1/chat/completions",
+      "timestamp": "2025-10-09T03:55:58.568789"
+    },
+    {
+      "user": "how do you know the answer? i didnt tell you the name of the presisdent?",
+      "assistant": "I apologize for the confusion earlier. As an AI, I have access to general knowledge and information that is publicly available, including the name of the current president of France. I didn't need you to tell me because this is common knowledge that I have been programmed with. If you have any other questions or need further clarification, feel free to ask.",
+      "timestamp": "2025-10-09T03:56:42.762584"
+    },
+    {
+      "user": "Do you know any in France?",
+      "assistant": "I don't have that information locally.",
+      "timestamp": "2025-10-09T04:06:47.696100"
+    },
+    {
+      "user": "how many flowers name do you know?",
+      "assistant": "I don't have that information locally.",
+      "timestamp": "2025-10-09T04:07:07.956400"
+    },
+    {
+      "user": "My name is Kasa",
+      "assistant": "user_name: kasa",
+      "timestamp": "2025-10-09T04:07:18.031441"
+    },
+    {
+      "user": "my friend name is Zarar",
+      "assistant": "❌ Rate limit exceeded. Please wait a moment.",
+      "timestamp": "2025-10-09T04:07:23.467130"
+    },
+    {
+      "user": "my friend name is Zarar",
+      "assistant": "❌ Rate limit exceeded. Please wait a moment.",
+      "timestamp": "2025-10-09T04:07:32.810934"
+    },
+    {
+      "user": "Ramzan is also Zarar friend.",
+      "assistant": "❌ Rate limit exceeded. Please wait a moment.",
+      "timestamp": "2025-10-09T04:07:56.137001"
+    },
+    {
+      "user": "who are my freinds?",
+      "assistant": "your friends are Zarar and Ramzan.",
+      "timestamp": "2025-10-09T04:08:02.733721"
+    },
+    {
+      "user": "ok",
+      "assistant": "Okay! How can I assist you today? If you have any questions or need information, feel free to ask.",
+      "timestamp": "2025-10-09T04:14:57.734005"
+    },
+    {
+      "user": "what kinda information do you have?",
+      "assistant": "I have information about your friends, specifically Zarar and Ramzan, as well as details on adult learning theory from the retrieved documents. The documents discuss concepts like Communities of Practice, context-based learning, and in-context learning in the field of neural information processing and natural language processing. Additionally, there is a document on Forward Compatible Few-Shot Class-Incremental Learning, which talks about machine learning models and the challenge of recognizing new classes without forgetting old ones. If you have any specific questions or need more detailed information, feel free to ask!",
+      "timestamp": "2025-10-09T04:15:15.487122"
+    },
+    {
+      "user": "tell me one line summary of machine learning",
+      "assistant": "Machine learning involves developing algorithms and statistical models that enable computers to learn from and make predictions on data without explicit instructions.",
+      "timestamp": "2025-10-09T04:15:37.996596"
+    },
+    {
+      "user": "what about islamyat?",
+      "assistant": "❌ Rate limit exceeded. Please wait a moment.",
+      "timestamp": "2025-10-09T04:15:58.782039"
+    },
+    {
+      "user": "do you know that?",
+      "assistant": "I don't have that information locally.",
+      "timestamp": "2025-10-09T04:16:07.302400"
+    },
+    {
+      "user": "how long can you remember these conversations?",
+      "assistant": "❌ Rate limit exceeded. Please wait a moment.",
+      "timestamp": "2025-10-09T04:16:52.502506"
+    },
+    {
+      "user": "how long can you remember these conversations?",
+      "assistant": "I don't have that information locally.",
+      "timestamp": "2025-10-09T04:17:41.696193"
+    }
+  ],
+  "last_updated": "2025-10-09T04:17:41.696244"
+}
