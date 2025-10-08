@@ -1,37 +1,37 @@
-# 🧠 AI RAG Agent: Local-First AI with Persistent Memory
+# AI RAG Agent
 
-A production-ready Retrieval-Augmented Generation (RAG) agent that combines local document search with intelligent conversation memory. Built for developers who want AI assistance without compromising data privacy or relying on external knowledge bases.
+A Retrieval-Augmented Generation (RAG) agent that integrates local document search with persistent conversation memory capabilities. The system operates exclusively on user-provided content, ensuring complete data privacy while delivering contextually relevant responses without external knowledge dependencies. This is specifically designed for developers who require AI assistance that maintains data sovereignty and eliminates reliance on external knowledge bases.
 
-## 🌟 Why This Project?
+## Why This Project?
 
-While most AI assistants use pre-trained world knowledge, this agent takes a different approach: **it only knows what you teach it**. Whether through conversation or local documents, the system builds its understanding exclusively from your input—making it ideal for sensitive data, proprietary information, or personalized use cases.
+This solution diverges from traditional AI systems by implementing a zero-external-knowledge architecture. The agent's understanding is derived solely from local documents and approved conversational data, establishing an ideal framework for secure enterprise environments requiring strict data governance and proprietary knowledge management.
 
-## ✨ Key Features
+## Key Features
 
-### 🔒 Privacy-First Architecture
+### Privacy-First Architecture
 - **Local Embeddings**: All document processing happens offline using sentence-transformers
 - **No External Knowledge**: This AI Agent never uses pre-trained world facts or external APIs for knowledge
-- **Persistent Local Storage**: Everything stays on local machine
+- **Persistent Local Storage**: Everything stays on local/user machine
 
-### 💭 Intelligent Memory System
-- **Conversation Memory**: Automatically remembers facts, preferences, and context from your chats
+### Intelligent Memory System
+- **Conversation Memory**: Automatically remembers facts, preferences, and context from user chats
 - **Smart Fact Extraction**: Identifies and stores key information from natural conversation
 - **Multi-session Persistence**: Remembers everything across restarts
-- **Flexible Recall**: Search and query your remembered information naturally
+- **Flexible Recall**: Search and query user remembered information naturally
 
-### 📚 Powerful Document Intelligence
+### Powerful Document Intelligence
 - **Multi-Format Support**: PDF, TXT, and Markdown files
 - **Automatic Indexing**: Simply add files to the `data` folder
-- **Semantic Search**: Find relevant information across all your documents
+- **Semantic Search**: Find relevant information across all local documents
 - **Source Attribution**: Always see which documents provided answers
 
-### 🛠️ Developer Experience
+### Developer Experience
 - **Clean CLI Interface**: Beautiful terminal interface with Rich formatting
 - **Easy Configuration**: Environment-based setup with sensible defaults
 - **Comprehensive Commands**: Built-in memory management and search tools
 - **API Flexibility**: Uses Moonshot AI for chat (easily swappable)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.8+
@@ -43,9 +43,10 @@ While most AI assistants use pre-trained world knowledge, this agent takes a dif
 1. **Clone and setup**:
 ```bash
 git clone <your-repo-url>
-cd moonshot-rag-agent
+cd rag-ai-agent
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate # For Mac users
+venv\Scripts\activate    # For Window users:
 ```
 
 2. **Install dependencies**:
@@ -72,11 +73,12 @@ python main.py
 ```
 
 
-The system will automatically index your documents on first launch and be ready for conversation.
+The system will automatically index local documents on first launch and be ready for conversation.
 
-# ⚙️ Configuration
+# Configuration
 **Environment Variables**
-Create a ```bash.env``` file with:
+
+Create a ```.env``` file with:
 
 ```env
 # Moonshot API Configuration
@@ -92,7 +94,7 @@ MEMORY_PATH=./memory.json
 ```
 
 **Adding Documents**
-Place any supported files in the ```bash data ``` directory:
+Place any supported files in the ```data``` directory:
 
 - **PDFs**: Research papers, manuals, reports
 - **Text files**: Notes, documentation, articles
@@ -105,7 +107,7 @@ rm -rf chroma_rag_db
 python main.py
 ```
 
-# 💬 Usage Examples
+# Usage Examples
 **Basic Interaction**
 ```text
 You> My name is Kasa and I'm a new PhD student in China.
@@ -121,7 +123,7 @@ Agent> Machine learning involves training models to recognize new classes withou
 **Memory Management**
 ```text
 You> remember my favorite programming language is Python
-Agent> ✅ Remembered: favorite programming language = Python
+Agent> Remembered: favorite programming language = Python
 
 You> search memory Python
 Agent> Search Results:
@@ -134,7 +136,7 @@ Agent> Recent conversation: :
        - favorite programming language: Python
 ```
 
-# 🏗️ Architecture
+# Architecture
 **Core Components**
 - **Vector Store**: ChromaDB with local embeddings
 - **Embeddings**: Sentence-transformers (all-MiniLM-L6-v2)
@@ -148,7 +150,7 @@ Agent> Recent conversation: :
 3. **Response Generation**: Context + Memory + Question → LLM → Answer
 4. **Memory Formation**: Conversation → Fact Extraction → Persistent Storage
 
-# 🛠️ Development
+# Development
 **Project Structure**
 ```text
 moonshot-rag-agent/
